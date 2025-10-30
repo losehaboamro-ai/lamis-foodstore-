@@ -1,0 +1,54 @@
+body {
+    background-color: #ffc0cb; /*lichteroze*/
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20 ;
+    padding: 0;
+    height: 700px;
+    
+}
+
+header {
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-bottom: 3px solid #f08080;
+
+}
+
+#foto{
+    height: 200px;
+    width: 400px;
+}
+
+nav ul {
+list-style-type: none;
+margin: 0;
+padding: 10px;
+background-color:  #f08080;
+text-align: center;
+}
+nav ul li a button {
+background-color: white;
+border : none ; 
+padding: 10px 20px  ;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+transition: 0,3s;
+width: 120px;
+height: 40px;
+}
+nav ul li a button:hover {
+background-color: #c05050;
+color: white;
+}
+ 
+ .voorwaarden-pagina {
+    background-color:#ffc0cb; /* zacht lichtblauw */
+    color: #333; /* donkere tekst zodat het leesbaar blijft */
+    min-height: 100vh; /* zorgt dat de hele pagina bedekt wordt */
+    margin: 0;
+    padding: 20px;
+}
+
+

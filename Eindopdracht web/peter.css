@@ -1,0 +1,49 @@
+body {
+    background-color: #ffc0cb; /*lichteroze*/
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+header {
+    text-align: center;
+    background-color: #ffc0cb;
+    padding: 20px;
+    border-bottom: 3px solid #f08080;
+}
+nav ul li a button {
+background-color: white;
+border : none ; 
+padding: 10px 20px  ;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+transition: 0,3s;
+width: 120px;
+height: 40px;
+}
+ul li {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+        padding-left: 45%;
+}
+
+
+ 
+.menu
+{
+        display:grid;
+        grid-template-columns: 50% 50%;
+}
+
+.naam
+{
+    grid-column: 1;
+}
+
+.prijs
+{
+    grid-column: 2;
+}
